@@ -61,6 +61,7 @@
   catppuccin.cursors.enable = true;
   catppuccin.hyprland.enable = false;
   catppuccin.hyprlock.enable = false;
+  home.pointerCursor.enable = true;
   home.pointerCursor.gtk.enable = true;
   home.pointerCursor.size = 32;
 }

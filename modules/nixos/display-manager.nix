@@ -15,7 +15,6 @@
   services.displayManager.autoLogin.user = "eaterr";
 
   # Use the decryption passphrase to also unlock the gnome-keyring
-  boot.initrd.systemd.enable = true;
   security.pam.services = {
     gdm-autologin.text = ''
       auth      requisite     pam_nologin.so

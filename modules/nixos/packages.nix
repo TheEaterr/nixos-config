@@ -1,10 +1,16 @@
-{pkgs, ...}: {
+{nixpkgs, pkgs, ...}: {
   programs.firefox.enable = true;
   # workaround to fix fount issue in firefox and thunderbird
   environment.sessionVariables.XDG_DATA_DIRS = [
 		"${pkgs.gsettings-desktop-schemas}/share/gsettings-schemas/${pkgs.gsettings-desktop-schemas.name}"
 		"${pkgs.gtk3}/share/gsettings-schemas/${pkgs.gtk3.name}"
 	];
+
+
+  # For Zotero
+  nixpkgs.config.permittedInsecurePackages = [
+    "firefox-esr-140-bin-unwrapped-140.17.0esr"
+  ];
 
   environment.systemPackages = with pkgs; [
     brightnessctl
@@ -62,7 +68,7 @@
     jdk21
     maven
     vscode
-    proton-vpn
+    unstable.proton-vpn
     gnumake
     sqlite
     go
