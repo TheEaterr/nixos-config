@@ -53,15 +53,15 @@ in {
     })
 
     hl.monitor({
-        output   = "desc:Dell Inc.DELL U2715H 6VY7R7BG045S",
-        mode     = "2560x1440",
-        position = "-1440x0",
+        output   = "desc:BNQ BenQ GW2480 LBM0209101Q",
+        mode     = "1920x1080",
+        position = "1920x0",
         scale    = 1,
-        transform = 1,
+        transform = 0,
     })
 
     hl.monitor({
-        output   = "desc:Dell Inc.DELL P2422H BDMV7N3",
+        output   = "desc:AOC 24G4ZR XL0S6HA005679",
         mode     = "1920x1080",
         position = "0x0",
         scale    = 1,

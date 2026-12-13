@@ -111,6 +111,10 @@
     useUserPackages = false;
   };
 
+  hardware.graphics.enable = true;
+  services.xserver.videoDrivers = [ "nvidia" ];
+  hardware.nvidia.open = true;
+
   boot.kernelPackages = pkgs.linuxPackages_latest;
 
   networking.hostName = "desktopp"; # Define your hostname.
