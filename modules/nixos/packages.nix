@@ -60,7 +60,7 @@
     libreoffice
     drawio
     onlyoffice-desktopeditors
-    discord
+    unstable.discord
     vlc
     sops
     age

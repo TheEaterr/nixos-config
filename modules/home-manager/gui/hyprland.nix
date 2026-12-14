@@ -186,7 +186,7 @@ in {
         misc = {
             disable_hyprland_logo = true,
             disable_splash_rendering = true,
-            background_color = "0x181825",
+            background_color = "0x${config.scheme.base01}",
             initial_workspace_tracking = 0,
             enable_swallow = true,
             swallow_regex = "^(kitty)$",
@@ -405,21 +405,21 @@ in {
 
     hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"))
 
-    hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("volumectl -d -u up"), { repeating = true })
+    hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("volumectl ${avizoFlag} -u up"), { repeating = true })
 
-    hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("volumectl -d -u down"), { repeating = true })
+    hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("volumectl ${avizoFlag} -u down"), { repeating = true })
 
-    hl.bind("XF86AudioMute", hl.dsp.exec_cmd("volumectl -d toggle-mute"))
+    hl.bind("XF86AudioMute", hl.dsp.exec_cmd("volumectl ${avizoFlag} toggle-mute"))
 
-    hl.bind("XF86AudioMicMute", hl.dsp.exec_cmd("volumectl -d -m toggle-mute"))
+    hl.bind("XF86AudioMicMute", hl.dsp.exec_cmd("volumectl ${avizoFlag} -m toggle-mute"))
 
     -- Change and save brightness setting, -d toggles
 
     -- dark mode icons
 
-    hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("lightctl -d up && light -O"), { repeating = true })
+    hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("lightctl ${avizoFlag} up && light -O"), { repeating = true })
 
-    hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("lightctl -d down && light -O"), { repeating = true })
+    hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("lightctl ${avizoFlag} down && light -O"), { repeating = true })
 
     -- Move focus with mainMod + arrow keys
 
