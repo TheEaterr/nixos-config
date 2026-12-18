@@ -135,7 +135,7 @@ in {
             border_size = 2,
             layout = "dwindle",
             col = {
-                active_border = "rgb(fab387)",
+                active_border = "rgb(${config.hexAccent})",
             },
         },
     })
@@ -496,11 +496,6 @@ in {
         hl.exec_cmd("blueman-applet")
         hl.exec_cmd("hyprctl setcursor default 32")
         hl.exec_cmd("signal-desktop --start-in-tray")
-    end)
-
-    -- Exec (run every reload)
-    hl.on("config.reloaded", function()
-        hl.exec_cmd("pkill waybar; sleep 1; waybar &")
     end)
   '';
 }
